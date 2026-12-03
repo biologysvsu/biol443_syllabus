@@ -132,8 +132,8 @@ Discrimination, harassment, or any form of disrespectful, disruptive or threaten
 | Week 10        | Nov 5       | Single-cell RNA-seq                              | Understanding cell types and their diversity.    **Student-Led Tutorials 4**                                                                              |
 | Week 11        | Nov 12       | Phylogenetics                                     | Overview of phylogenetic analysis and software. Tools: MEGA, RAxML. Hands-on: Construct a phylogenetic tree.    **Student-Led Tutorials 5**                                  |
 | Week 12        | Nov 19        | Variant Calling and Phylogenomics                | Tools: SAMtools, bcftools. Hands-on: Identify variants and compare to reference genomes.    **Student-Led Tutorials 7**                                                        |
-| **Weeks 13-15**|              | **Advanced Applications**                        |                                                 |
-| Week 13        | Nov 26       | Data Analysis and Visualization **(Midterm 2)**                  | Basics of R and RStudio. Hands-on: Visualize gene expression data.|
-| Week 14        | Dec 3       | Human Variation and Personalized Medicine        | Overview of genetic variation and its implications. Reading: Kohane paper discussion.|
+| Week 13        | Nov 26       | THANKSGIVING BREAK  | |
+| **Weeks 14-16**|              | **Advanced Applications**                        |                                                 |
+| Week 14        | Dec 3       | Human Variation and Ancestry        | Overview of genetic variation and its implications. Reading: Kohane paper discussion.|
 | Week 15        | Dec 10       | Final Project                                    | Student groups design and run a bioinformatics pipeline using learned tools. Example: Analyze RNA-seq data or construct a phylogenetic tree.|
-| Week 16        | Dec 17        | Final Exam                                       | Comprehensive written and practical exam.|
+| Week 16        | Dec 17        | Final Exam                                       | Comprehensive written exam.|
